@@ -98,10 +98,10 @@ const MONTHS = [
   {
     label: "Oct",
     status: "in_progress",
-    steps:  6430,   goal_steps:  10000,
-    screen: 230,   goal_screen: 120,
-    verses: 176,   goal_verses: 150,
-    sand:   3.27,   goal_sand:   8,
+    steps:  6690,   goal_steps:  10000,
+    screen: 298,   goal_screen: 120,
+    verses: 157,   goal_verses: 150,
+    sand:   2.64,   goal_sand:   8,
   },
   {
     label: "Nov",

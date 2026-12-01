@@ -108,7 +108,7 @@ const MONTHS = [
     status: "complete",
     steps:  7209,   goal_steps:  10000,
     screen: 411,   goal_screen: 120,
-    verses: 34,   goal_verses: 140,
+    verses: 34,   goal_verses: 150,
     sand:   3.0,   goal_sand:   8,
   },
   {
